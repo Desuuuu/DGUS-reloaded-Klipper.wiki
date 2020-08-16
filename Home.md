@@ -1,1 +1,3 @@
-Welcome to the DGUS-reloaded-Klipper wiki!
+## Reference
+
+* [Flashing the firmware](Flashing-the-firmware)
